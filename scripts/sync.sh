@@ -108,6 +108,7 @@ log "Syncing new items to $LOCAL_DEST..."
 rsync -av \
   --from0 \
   --files-from="$REMOTE_ITEMS_TMP" \
+  --recursive \
   -e "$RSYNC_SSH" \
   "$SEEDBOX_HOST:$APP_BASE/" \
   "$LOCAL_DEST/"
